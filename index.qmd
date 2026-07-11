@@ -1,0 +1,28 @@
+---
+title: Welcome
+---
+
+# Welcome
+
+A growing collection of ready-to-use commands, code snippets, and templates for everyday work.
+
+::: callout-tip
+Use the search bar to quickly find a command. Click the **Copy** button on any code block, paste it into your terminal or editor, and modify it as needed.
+:::
+
+
+------------------------------------------------------------------------
+
+## About
+
+This handbook is a personal collection of frequently used commands and code snippets for:
+
+- Linux
+- Docker
+- Git
+- R
+- SQL
+- PostgreSQL
+- Shiny
+
+Happy coding!

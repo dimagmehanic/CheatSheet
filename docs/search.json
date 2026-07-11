@@ -1,0 +1,32 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Cheat Sheet Handbook",
+    "section": "",
+    "text": "Welcome\nA growing collection of ready-to-use commands, code snippets, and templates for everyday work.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Welcome</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#about",
+    "href": "index.html#about",
+    "title": "Cheat Sheet Handbook",
+    "section": "About",
+    "text": "About\nThis handbook is a personal collection of frequently used commands and code snippets for:\n\nLinux\nDocker\nGit\nR\nSQL\nPostgreSQL\nShiny\n\nHappy coding!",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Welcome</span>"
+    ]
+  },
+  {
+    "objectID": "R.html",
+    "href": "R.html",
+    "title": "R",
+    "section": "",
+    "text": "Quatro\n# Preview the book (auto-rebuild on save)\nquarto preview\n# Render the entire book\nquarto render\n# Render a specific file\nquarto render index.qmd\n# Render to HTML\nquarto render --to html\n# Check Quarto version\nquarto check\n# Show Quarto version\nquarto --version\n# List available Quarto commands\nquarto help",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>R</span>"
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "Cheat Sheet Handbook"
+  author: "Dmytro Hasan"
+
+  sidebar:
+    search: true
+    tools:
+      - icon: github
+        href: https://github.com/dimagmehanic
+        text: GitHub
+
+      - icon: linkedin
+        href: https://linkedin.com/in/dmytro-hasan-29a420a8
+        text: LinkedIn
+
+  chapters:
+    - index.qmd
+    - R.qmd
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    number-sections: false
+    anchor-sections: true
+    smooth-scroll: true
+
+    # Code blocks
+    code-copy: true
+    code-copy-tooltip: true
+    code-overflow: wrap
+    code-line-numbers: false
+
+execute:
+  freeze: auto

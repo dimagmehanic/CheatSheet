@@ -1,0 +1,40 @@
+---
+title: R
+---
+
+# Quatro
+
+``` bash
+# Preview the book (auto-rebuild on save)
+quarto preview
+```
+
+``` bash
+# Render the entire book
+quarto render
+```
+
+``` bash
+# Render a specific file
+quarto render index.qmd
+```
+
+``` bash
+# Render to HTML
+quarto render --to html
+```
+
+``` bash
+# Check Quarto version
+quarto check
+```
+
+``` bash
+# Show Quarto version
+quarto --version
+```
+
+``` bash
+# List available Quarto commands
+quarto help
+```

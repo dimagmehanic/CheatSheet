@@ -2,39 +2,79 @@
 title: R
 ---
 
-# Quatro
+# 📘 Quatro
+
+Preview the book (auto-rebuild on save)
 
 ``` bash
-# Preview the book (auto-rebuild on save)
 quarto preview
 ```
 
+Render the entire book
+
 ``` bash
-# Render the entire book
 quarto render
 ```
 
+Render a specific file
+
 ``` bash
-# Render a specific file
 quarto render index.qmd
 ```
 
+Render to HTML
+
 ``` bash
-# Render to HTML
 quarto render --to html
 ```
 
+Check Quarto version
+
 ``` bash
-# Check Quarto version
 quarto check
 ```
 
+Show Quarto version
+
 ``` bash
-# Show Quarto version
 quarto --version
 ```
 
+List available Quarto commands
+
 ``` bash
-# List available Quarto commands
 quarto help
 ```
+
+# 📦 renv
+
+- init project
+``` r
+renv::init()
+```
+- save packages
+``` r
+renv::snapshot()
+```
+- restore from lockfile
+``` r
+renv::restore()
+```
+- check differences
+``` r
+renv::status()
+```
+- install package
+``` r
+renv::install("pkg")
+```
+- update packages
+``` r
+renv::update() 
+```
+- remove unused
+``` r
+renv::clean()
+```
+
+💡 Commit `renv.lock` for reproducibility

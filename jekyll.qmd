@@ -1,0 +1,21 @@
+---
+title: "Jekyll" 
+---
+
+# 💎 Jekyll
+
+Start development server
+``` bash
+jekyll serve
+```
+
+Clean generated files
+
+``` bash
+jekyll clean
+```
+Build website
+
+``` bash
+jekyll build
+```

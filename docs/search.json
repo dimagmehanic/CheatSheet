@@ -24,9 +24,19 @@
     "href": "R.html",
     "title": "R",
     "section": "",
-    "text": "Quatro\n# Preview the book (auto-rebuild on save)\nquarto preview\n# Render the entire book\nquarto render\n# Render a specific file\nquarto render index.qmd\n# Render to HTML\nquarto render --to html\n# Check Quarto version\nquarto check\n# Show Quarto version\nquarto --version\n# List available Quarto commands\nquarto help",
+    "text": "📘 Quatro\nPreview the book (auto-rebuild on save)\nquarto preview\nRender the entire book\nquarto render\nRender a specific file\nquarto render index.qmd\nRender to HTML\nquarto render --to html\nCheck Quarto version\nquarto check\nShow Quarto version\nquarto --version\nList available Quarto commands\nquarto help\n\n\n📦 renv\n\ninit project\n\nrenv::init()\n\nsave packages\n\nrenv::snapshot()\n\nrestore from lockfile\n\nrenv::restore()\n\ncheck differences\n\nrenv::status()\n\ninstall package\n\nrenv::install(\"pkg\")\n\nupdate packages\n\nrenv::update() \n\nremove unused\n\nrenv::clean()\n💡 Commit renv.lock for reproducibility",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>R</span>"
+    ]
+  },
+  {
+    "objectID": "jekyll.html",
+    "href": "jekyll.html",
+    "title": "Jekyll",
+    "section": "",
+    "text": "💎 Jekyll\nStart development server\njekyll serve\nClean generated files\njekyll clean\nBuild website\njekyll build",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Jekyll</span>"
     ]
   }
 ]

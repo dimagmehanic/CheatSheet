@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.37">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>🖥️ Terminal – Cheat Sheet Handbook</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./jekyll.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-95edd58b3b27b9774827898c46d4f452.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Terminal.html"><span class="chapter-title">🖥️ Terminal</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Cheat Sheet Handbook</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://github.com/dimagmehanic" title="GitHub" class="quarto-navigation-tool px-1" aria-label="GitHub"><i class="bi bi-github"></i></a>
+    <a href="https://linkedin.com/in/dmytro-hasan-29a420a8" title="LinkedIn" class="quarto-navigation-tool px-1" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Welcome</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./R.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">📊 R</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./jekyll.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">💎 Jekyll</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Terminal.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">🖥️ Terminal</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#ssh" id="toc-ssh" class="nav-link active" data-scroll-target="#ssh">&gt;_ ssh</a>
+  <ul class="collapse">
+  <li><a href="#installation" id="toc-installation" class="nav-link" data-scroll-target="#installation">Installation</a></li>
+  <li><a href="#configure-ssh-key-authentication" id="toc-configure-ssh-key-authentication" class="nav-link" data-scroll-target="#configure-ssh-key-authentication">Configure SSH Key Authentication</a>
+  <ul class="collapse">
+  <li><a href="#method-2-ssh-copy-id" id="toc-method-2-ssh-copy-id" class="nav-link" data-scroll-target="#method-2-ssh-copy-id">Method 2 — ssh-copy-id</a></li>
+  </ul></li>
+  <li><a href="#configure-ssh" id="toc-configure-ssh" class="nav-link" data-scroll-target="#configure-ssh">Configure SSH</a></li>
+  <li><a href="#useful-ssh-commands" id="toc-useful-ssh-commands" class="nav-link" data-scroll-target="#useful-ssh-commands">Useful SSH Commands</a></li>
+  </ul></li>
+  <li><a href="#edit-etcsysctl.conf" id="toc-edit-etcsysctl.conf" class="nav-link" data-scroll-target="#edit-etcsysctl.conf">Edit /etc/sysctl.conf</a></li>
+  <li><a href="#ufw-firewall" id="toc-ufw-firewall" class="nav-link" data-scroll-target="#ufw-firewall">🔥 UFW Firewall</a></li>
+  <li><a href="#linux-command-cheat-sheet" id="toc-linux-command-cheat-sheet" class="nav-link" data-scroll-target="#linux-command-cheat-sheet">🖥️ Linux Command Cheat Sheet</a>
+  <ul class="collapse">
+  <li><a href="#system-information" id="toc-system-information" class="nav-link" data-scroll-target="#system-information">🖥️ System Information</a></li>
+  <li><a href="#shutdown-and-reboot" id="toc-shutdown-and-reboot" class="nav-link" data-scroll-target="#shutdown-and-reboot">🔌 Shutdown and Reboot</a></li>
+  <li><a href="#files-and-directories" id="toc-files-and-directories" class="nav-link" data-scroll-target="#files-and-directories">📁 Files and Directories</a></li>
+  <li><a href="#find-files" id="toc-find-files" class="nav-link" data-scroll-target="#find-files">🔎 Find Files</a></li>
+  <li><a href="#mount-and-unmount-filesystems" id="toc-mount-and-unmount-filesystems" class="nav-link" data-scroll-target="#mount-and-unmount-filesystems">💾 Mount and Unmount Filesystems</a></li>
+  <li><a href="#disk-usage" id="toc-disk-usage" class="nav-link" data-scroll-target="#disk-usage">💽 Disk Usage</a></li>
+  <li><a href="#users-and-groups" id="toc-users-and-groups" class="nav-link" data-scroll-target="#users-and-groups">👤 Users and Groups</a></li>
+  <li><a href="#file-permissions-and-ownership" id="toc-file-permissions-and-ownership" class="nav-link" data-scroll-target="#file-permissions-and-ownership">🔐 File Permissions and Ownership</a></li>
+  <li><a href="#extended-file-attributes" id="toc-extended-file-attributes" class="nav-link" data-scroll-target="#extended-file-attributes">🛡️ Extended File Attributes</a></li>
+  <li><a href="#compression-and-archives" id="toc-compression-and-archives" class="nav-link" data-scroll-target="#compression-and-archives">📦 Compression and Archives</a></li>
+  <li><a href="#rpm-packages" id="toc-rpm-packages" class="nav-link" data-scroll-target="#rpm-packages">📦 RPM Packages</a></li>
+  <li><a href="#yum-package-manager" id="toc-yum-package-manager" class="nav-link" data-scroll-target="#yum-package-manager">📦 YUM Package Manager</a></li>
+  <li><a href="#debian-ubuntu-packages" id="toc-debian-ubuntu-packages" class="nav-link" data-scroll-target="#debian-ubuntu-packages">📦 Debian / Ubuntu Packages</a>
+  <ul class="collapse">
+  <li><a href="#dpkg" id="toc-dpkg" class="nav-link" data-scroll-target="#dpkg">DPKG</a></li>
+  <li><a href="#apt" id="toc-apt" class="nav-link" data-scroll-target="#apt">APT</a></li>
+  </ul></li>
+  <li><a href="#pacman" id="toc-pacman" class="nav-link" data-scroll-target="#pacman">🐧 Pacman</a></li>
+  <li><a href="#reading-files" id="toc-reading-files" class="nav-link" data-scroll-target="#reading-files">📄 Reading Files</a></li>
+  <li><a href="#search-and-text-processing" id="toc-search-and-text-processing" class="nav-link" data-scroll-target="#search-and-text-processing">🔍 Search and Text Processing</a></li>
+  <li><a href="#file-format-conversion" id="toc-file-format-conversion" class="nav-link" data-scroll-target="#file-format-conversion">🔄 File Format Conversion</a></li>
+  <li><a href="#filesystem-checks" id="toc-filesystem-checks" class="nav-link" data-scroll-target="#filesystem-checks">💽 Filesystem Checks</a></li>
+  <li><a href="#create-filesystems" id="toc-create-filesystems" class="nav-link" data-scroll-target="#create-filesystems">💿 Create Filesystems</a></li>
+  <li><a href="#swap" id="toc-swap" class="nav-link" data-scroll-target="#swap">🔄 Swap</a></li>
+  <li><a href="#backup-and-synchronization" id="toc-backup-and-synchronization" class="nav-link" data-scroll-target="#backup-and-synchronization">💾 Backup and Synchronization</a></li>
+  <li><a href="#cd-dvd-iso" id="toc-cd-dvd-iso" class="nav-link" data-scroll-target="#cd-dvd-iso">💿 CD / DVD / ISO</a></li>
+  <li><a href="#network-lan-wi-fi" id="toc-network-lan-wi-fi" class="nav-link" data-scroll-target="#network-lan-wi-fi">🌐 Network — LAN &amp; Wi-Fi</a></li>
+  <li><a href="#windows-networks-samba" id="toc-windows-networks-samba" class="nav-link" data-scroll-target="#windows-networks-samba">🪟 Windows Networks — Samba</a></li>
+  <li><a href="#iptables-firewall" id="toc-iptables-firewall" class="nav-link" data-scroll-target="#iptables-firewall">🛡️ IPTABLES Firewall</a></li>
+  <li><a href="#processes-and-system-monitoring" id="toc-processes-and-system-monitoring" class="nav-link" data-scroll-target="#processes-and-system-monitoring">⚙️ Processes and System Monitoring</a></li>
+  <li><a href="#help-and-documentation" id="toc-help-and-documentation" class="nav-link" data-scroll-target="#help-and-documentation">📚 Help and Documentation</a></li>
+  <li><a href="#encryption-and-downloads" id="toc-encryption-and-downloads" class="nav-link" data-scroll-target="#encryption-and-downloads">🔐 Encryption and Downloads</a></li>
+  <li><a href="#scheduling" id="toc-scheduling" class="nav-link" data-scroll-target="#scheduling">🕒 Scheduling</a></li>
+  <li><a href="#shell-aliases" id="toc-shell-aliases" class="nav-link" data-scroll-target="#shell-aliases">🔗 Shell Aliases</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">🖥️ Terminal</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="ssh" class="level1">
+<h1>&gt;_ ssh</h1>
+<section id="installation" class="level2">
+<h2 class="anchored" data-anchor-id="installation">Installation</h2>
+<p>Update the System</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">apt-get</span> update</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">apt-get</span> upgrade</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Install the OpenSSH server:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt-get install openssh-server</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Check that the SSH service is running:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> systemctl status ssh</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>If it is not running, start it:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> systemctl start ssh</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Enable SSH to start automatically when the system boots:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> systemctl enable ssh</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="configure-ssh-key-authentication" class="level2">
+<h2 class="anchored" data-anchor-id="configure-ssh-key-authentication">Configure SSH Key Authentication</h2>
+<p>Generate an SSH Key</p>
+<p>On your local machine, generate an SSH key pair:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ssh-keygen</span> <span class="at">-t</span> rsa</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Press Enter to use the default file location, or specify a custom path.</p>
+<p>Transfer the Public Key to the Server ### Method 1 — scp</p>
+<p>Copy the public key to the server:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">scp</span> ~/.ssh/id_rsa.pub user@server.com:~</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Then, on the server, add the key to authorized_keys:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu">cat</span> ~/id_rsa.pub <span class="op">&gt;&gt;</span> ~/.ssh/authorized_keys</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Set the correct permissions:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">chmod</span> 700 ~/.ssh</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="fu">chmod</span> 600 ~/.ssh/authorized_keys</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<section id="method-2-ssh-copy-id" class="level3">
+<h3 class="anchored" data-anchor-id="method-2-ssh-copy-id">Method 2 — ssh-copy-id</h3>
+<p>Copy the public key and add it to authorized_keys automatically:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="ex">ssh-copy-id</span> <span class="at">-i</span> ~/.ssh/id_rsa.pub user@server.com</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>This is usually the easier and recommended method.</p>
+<p>Test the Connection</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ssh</span> user@server.com</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>If key authentication is configured correctly, SSH should use your key instead of asking for the account password.</p>
+</section>
+</section>
+<section id="configure-ssh" class="level2">
+<h2 class="anchored" data-anchor-id="configure-ssh">Configure SSH</h2>
+<p>Edit the SSH configuration file:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> nano /etc/ssh/sshd_config</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Find:</p>
+<pre><code>Port 22</code></pre>
+<p>Uncomment it and specify your desired port:</p>
+<pre><code>Port 2222</code></pre>
+<p>Recommended to change the following lines in /etc/sshd_config</p>
+<pre><code>ChallengeResponseAuthentication no
+PasswordAuthentication no
+UsePAM no
+PermitRootLogin no</code></pre>
+</section>
+<section id="useful-ssh-commands" class="level2">
+<h2 class="anchored" data-anchor-id="useful-ssh-commands">Useful SSH Commands</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> systemctl status ssh    <span class="co"># Check SSH server status</span></span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> systemctl start ssh     <span class="co"># Start the SSH server</span></span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> systemctl stop ssh      <span class="co"># Stop the SSH server</span></span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> systemctl restart ssh   <span class="co"># Restart the SSH server</span></span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> systemctl enable ssh    <span class="co"># Enable SSH at system startup</span></span>
+<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> systemctl disable ssh   <span class="co"># Disable SSH at system startup</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+</section>
+<section id="edit-etcsysctl.conf" class="level1">
+<h1>Edit /etc/sysctl.conf</h1>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/sysctl.webp" class="img-fluid figure-img"></p>
+<figcaption>Linux Security</figcaption>
+</figure>
+</div>
+</section>
+<section id="ufw-firewall" class="level1">
+<h1>🔥 UFW Firewall</h1>
+<p>Install UFW:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt-get install ufw</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Check the firewall status:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> ufw status</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Set the default firewall policies:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb19"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> ufw default deny incoming</span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> ufw default allow outgoing</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Allow connections from an IP address or port:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb20"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> ufw allow [ip<span class="kw">|</span><span class="ex">port...]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>For example, allow SSH on port 2222:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb21"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> ufw allow 2222/tcp</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Enable the firewall:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb22"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> ufw enable</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Disable the firewall:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb23"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> ufw disable</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Check the firewall rules:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb24"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> ufw status verbose</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="linux-command-cheat-sheet" class="level1">
+<h1>🖥️ Linux Command Cheat Sheet</h1>
+<section id="system-information" class="level2">
+<h2 class="anchored" data-anchor-id="system-information">🖥️ System Information</h2>
+<ul>
+<li><code>arch</code> — Display the system architecture.</li>
+<li><code>uname -m</code> — Display the machine hardware architecture.</li>
+<li><code>uname -r</code> — Display the kernel release version.</li>
+<li><code>dmidecode -q</code> — Display hardware information from SMBIOS/DMI.</li>
+<li><code>hdparm -i /dev/sda</code> — Display drive identification information.</li>
+<li><code>hdparm -tT /dev/sda</code> — Test disk read performance.</li>
+<li><code>cat /proc/cpuinfo</code> — Display CPU information.</li>
+<li><code>cat /proc/interrupts</code> — Display interrupt information.</li>
+<li><code>cat /proc/meminfo</code> — Display detailed memory information.</li>
+<li><code>cat /proc/swaps</code> — Display active swap devices.</li>
+<li><code>cat /proc/version</code> — Display kernel version information.</li>
+<li><code>cat /proc/net/dev</code> — Display network interface statistics.</li>
+<li><code>cat /proc/mounts</code> — Display currently mounted filesystems.</li>
+<li><code>lspci -tv</code> — Display PCI devices as a tree.</li>
+<li><code>lsusb -tv</code> — Display USB devices as a tree.</li>
+<li><code>date</code> — Display the current date and time.</li>
+<li><code>cal 2007</code> — Display the calendar for 2007.</li>
+</ul>
+<hr>
+</section>
+<section id="shutdown-and-reboot" class="level2">
+<h2 class="anchored" data-anchor-id="shutdown-and-reboot">🔌 Shutdown and Reboot</h2>
+<ul>
+<li><code>shutdown -h now</code> — Shut down the system immediately.</li>
+<li><code>shutdown -h +10</code> — Shut down the system in 10 minutes.</li>
+<li><code>shutdown -c</code> — Cancel a scheduled shutdown.</li>
+<li><code>shutdown -r now</code> — Reboot the system immediately.</li>
+<li><code>reboot</code> — Reboot the system.</li>
+<li><code>logout</code> — Log out of the current shell session.</li>
+</ul>
+<hr>
+</section>
+<section id="files-and-directories" class="level2">
+<h2 class="anchored" data-anchor-id="files-and-directories">📁 Files and Directories</h2>
+<ul>
+<li><code>cd /home</code> — Change to the <code>/home</code> directory.</li>
+<li><code>cd ..</code> — Move to the parent directory.</li>
+<li><code>cd ../..</code> — Move up two directory levels.</li>
+<li><code>cd</code> — Return to the current user’s home directory.</li>
+<li><code>cd ~user</code> — Go to another user’s home directory.</li>
+<li><code>cd -</code> — Return to the previous directory.</li>
+<li><code>pwd</code> — Display the current working directory.</li>
+<li><code>ls</code> — List files and directories.</li>
+<li><code>ls -F</code> — List files with type indicators.</li>
+<li><code>ls -l</code> — List files in long format.</li>
+<li><code>ls -a</code> — List all files, including hidden files.</li>
+<li><code>ls -lh</code> — List files with human-readable sizes.</li>
+<li><code>ls *[0-9]*</code> — List files containing numbers in their names.</li>
+<li><code>tree</code> — Display directories as a tree.</li>
+<li><code>mkdir dir1</code> — Create a directory named <code>dir1</code>.</li>
+<li><code>mkdir dir1 dir2</code> — Create multiple directories.</li>
+<li><code>mkdir -p /tmp/dir1/dir2</code> — Create nested directories.</li>
+<li><code>rm -f file1</code> — Force-remove a file.</li>
+<li><code>rmdir dir1</code> — Remove an empty directory.</li>
+<li><code>rm -rf dir1</code> — Recursively remove a directory and its contents.</li>
+<li><code>rm -rf dir1 dir2</code> — Remove multiple directories and their contents.</li>
+<li><code>mv dir1 new_dir</code> — Rename or move a directory.</li>
+<li><code>cp file1 file2</code> — Copy <code>file1</code> to <code>file2</code>.</li>
+<li><code>cp dir/* .</code> — Copy the contents of <code>dir</code> to the current directory.</li>
+<li><code>cp -a /tmp/dir1 .</code> — Copy a directory while preserving attributes.</li>
+<li><code>cp -a dir1 dir2</code> — Copy <code>dir1</code> recursively to <code>dir2</code>.</li>
+<li><code>ln -s file1 link1</code> — Create a symbolic link.</li>
+<li><code>ln file1 link1</code> — Create a hard link.</li>
+<li><code>touch file1</code> — Create an empty file or update its timestamp.</li>
+<li><code>touch -t 0712250000 file1</code> — Set a specific timestamp using <code>MMDDhhmm</code>.</li>
+</ul>
+<hr>
+</section>
+<section id="find-files" class="level2">
+<h2 class="anchored" data-anchor-id="find-files">🔎 Find Files</h2>
+<ul>
+<li><code>find / -name file1</code> — Search the entire filesystem for <code>file1</code>.</li>
+<li><code>find / -user user1</code> — Find files owned by <code>user1</code>.</li>
+<li><code>find /home/user1 -name "*.bin"</code> — Find <code>.bin</code> files under <code>/home/user1</code>.</li>
+<li><code>find /usr/bin -type f -atime +100</code> — Find files not accessed for more than 100 days.</li>
+<li><code>find /usr/bin -type f -mtime -10</code> — Find files modified within the last 10 days.</li>
+<li><code>find / -name "*.rpm"</code> — Find RPM packages across the filesystem.</li>
+<li><code>find / -xdev -name "*.rpm"</code> — Search without crossing filesystem boundaries.</li>
+<li><code>locate "*.ps"</code> — Quickly search the database for <code>.ps</code> files.</li>
+<li><code>whereis halt</code> — Find the binary, source, and manual page for <code>halt</code>.</li>
+<li><code>which halt</code> — Show the executable path used for <code>halt</code>.</li>
+</ul>
+<blockquote class="blockquote">
+<p><strong>Tip:</strong> <code>locate</code> uses a database that may need to be updated with <code>updatedb</code>.</p>
+</blockquote>
+<hr>
+</section>
+<section id="mount-and-unmount-filesystems" class="level2">
+<h2 class="anchored" data-anchor-id="mount-and-unmount-filesystems">💾 Mount and Unmount Filesystems</h2>
+<ul>
+<li><code>mount /dev/sda2 /mnt/sda2</code> — Mount a filesystem at <code>/mnt/sda2</code>.</li>
+<li><code>umount /dev/sda2</code> — Unmount the filesystem.</li>
+<li><code>fuser -km /mnt/sda2</code> — Terminate processes using the mounted filesystem.</li>
+<li><code>umount -n /mnt/sda2</code> — Unmount without updating <code>/etc/mtab</code>.</li>
+<li><code>mount /dev/fd0 /mnt/floppy</code> — Mount a floppy disk.</li>
+<li><code>mount /dev/cdrom /mnt/cdrom</code> — Mount a CD/DVD.</li>
+<li><code>mount -o loop file.iso /mnt/cdrom</code> — Mount an ISO image.</li>
+<li><code>mount -t vfat /dev/sda5 /mnt/sda5</code> — Mount a FAT32 filesystem.</li>
+<li><code>mount -t cifs //server/share /mnt/share -o username=user</code> — Mount a Windows SMB/CIFS share.</li>
+<li><code>mount --bind /home/user/prg /var/ftp/user</code> — Bind one directory to another location.</li>
+</ul>
+<blockquote class="blockquote">
+<p><strong>Note:</strong> Device names such as <code>/dev/hda</code> and <code>/dev/hdc</code> are legacy names. Modern systems normally use <code>/dev/sda</code>, <code>/dev/nvme0n1</code>, etc.</p>
+</blockquote>
+<hr>
+</section>
+<section id="disk-usage" class="level2">
+<h2 class="anchored" data-anchor-id="disk-usage">💽 Disk Usage</h2>
+<ul>
+<li><code>df -h</code> — Display filesystem disk usage in human-readable format.</li>
+<li><code>ls -lSr | more</code> — List files by size, smallest first.</li>
+<li><code>du -sh dir1</code> — Display the total size of <code>dir1</code>.</li>
+<li><code>du -sk * | sort -rn</code> — Display directories/files sorted by size.</li>
+<li><code>du -sh * | sort -h</code> — Display items sorted by human-readable size.</li>
+</ul>
+<hr>
+</section>
+<section id="users-and-groups" class="level2">
+<h2 class="anchored" data-anchor-id="users-and-groups">👤 Users and Groups</h2>
+<ul>
+<li><code>groupadd group_name</code> — Create a new group.</li>
+<li><code>groupdel group_name</code> — Delete a group.</li>
+<li><code>groupmod -n new_group_name old_group_name</code> — Rename a group.</li>
+<li><code>useradd user1</code> — Create a new user.</li>
+<li><code>useradd -m -s /bin/bash user1</code> — Create a user with a home directory and Bash shell.</li>
+<li><code>userdel -r user1</code> — Delete a user and their home directory.</li>
+<li><code>usermod -c "User FTP" user1</code> — Change a user’s description.</li>
+<li><code>passwd</code> — Change the current user’s password.</li>
+<li><code>passwd user1</code> — Change another user’s password.</li>
+<li><code>chage -E 2026-12-31 user1</code> — Set an account expiration date.</li>
+<li><code>pwck</code> — Check the integrity of <code>/etc/passwd</code> and <code>/etc/shadow</code>.</li>
+<li><code>grpck</code> — Check the integrity of <code>/etc/group</code>.</li>
+<li><code>newgrp group_name</code> — Start a shell with a different group ID.</li>
+</ul>
+<hr>
+</section>
+<section id="file-permissions-and-ownership" class="level2">
+<h2 class="anchored" data-anchor-id="file-permissions-and-ownership">🔐 File Permissions and Ownership</h2>
+<ul>
+<li><code>ls -lh</code> — Display files with permissions and human-readable sizes.</li>
+<li><code>chmod ugo+rwx directory1</code> — Give user, group, and others read/write/execute permissions.</li>
+<li><code>chmod 777 directory1</code> — Give everyone full permissions.</li>
+</ul>
+<blockquote class="blockquote">
+<p><strong>Warning:</strong> <code>chmod 777</code> is usually not recommended because it grants excessive permissions.</p>
+</blockquote>
+<ul>
+<li><code>chmod go-rwx directory1</code> — Remove all permissions for group and others.</li>
+<li><code>chown user1 file1</code> — Change the owner of <code>file1</code>.</li>
+<li><code>chown -R user1 directory1</code> — Recursively change directory ownership.</li>
+<li><code>chgrp group1 file1</code> — Change the group ownership of a file.</li>
+<li><code>chown user1:group1 file1</code> — Change both owner and group.</li>
+<li><code>find / -perm -4000 -type f</code> — Find files with the SUID bit set.</li>
+<li><code>chmod u+s /bin/binary_file</code> — Set the SUID bit.</li>
+<li><code>chmod u-s /bin/binary_file</code> — Remove the SUID bit.</li>
+<li><code>chmod g+s /home/public</code> — Set the SGID bit.</li>
+<li><code>chmod g-s /home/public</code> — Remove the SGID bit.</li>
+<li><code>chmod +t /home/public</code> — Set the sticky bit.</li>
+<li><code>chmod -t /home/public</code> — Remove the sticky bit.</li>
+</ul>
+<hr>
+</section>
+<section id="extended-file-attributes" class="level2">
+<h2 class="anchored" data-anchor-id="extended-file-attributes">🛡️ Extended File Attributes</h2>
+<ul>
+<li><code>chattr +a file1</code> — Allow a file to be modified only by appending.</li>
+<li><code>chattr +c file1</code> — Enable compression on supported filesystems.</li>
+<li><code>chattr +d file1</code> — Exclude the file from <code>dump</code> backups.</li>
+<li><code>chattr +i file1</code> — Make the file immutable.</li>
+<li><code>chattr +s file1</code> — Securely delete file contents when removed, if supported.</li>
+<li><code>chattr +S file1</code> — Make filesystem updates synchronous.</li>
+<li><code>chattr +u file1</code> — Preserve file contents for undelete support, if supported.</li>
+<li><code>lsattr</code> — Display extended file attributes.</li>
+</ul>
+<blockquote class="blockquote">
+<p><strong>Important:</strong> <code>chattr</code> options depend on the filesystem and may not be supported everywhere.</p>
+</blockquote>
+<hr>
+</section>
+<section id="compression-and-archives" class="level2">
+<h2 class="anchored" data-anchor-id="compression-and-archives">📦 Compression and Archives</h2>
+<ul>
+<li><code>bunzip2 file1.bz2</code> — Decompress a <code>.bz2</code> file.</li>
+<li><code>gunzip file1.gz</code> — Decompress a <code>.gz</code> file.</li>
+<li><code>gzip file1</code> — Compress <code>file1</code>.</li>
+<li><code>bzip2 file1</code> — Compress <code>file1</code> using bzip2.</li>
+<li><code>gzip -9 file1</code> — Compress using maximum gzip compression.</li>
+<li><code>tar -cvf archive.tar file1</code> — Create a tar archive.</li>
+<li><code>tar -cvf archive.tar file1 file2 dir1</code> — Create an archive from multiple files/directories.</li>
+<li><code>tar -tf archive.tar</code> — List archive contents.</li>
+<li><code>tar -xvf archive.tar</code> — Extract a tar archive.</li>
+<li><code>tar -xvf archive.tar -C /tmp</code> — Extract an archive into <code>/tmp</code>.</li>
+<li><code>tar -cjf archive.tar.bz2 dir1</code> — Create a bzip2-compressed tar archive.</li>
+<li><code>tar -xjf archive.tar.bz2</code> — Extract a bzip2-compressed tar archive.</li>
+<li><code>tar -czf archive.tar.gz dir1</code> — Create a gzip-compressed tar archive.</li>
+<li><code>tar -xzf archive.tar.gz</code> — Extract a gzip-compressed tar archive.</li>
+<li><code>zip file1.zip file1</code> — Create a ZIP archive.</li>
+<li><code>zip -r file1.zip file1 file2 dir1</code> — Create a ZIP archive recursively.</li>
+<li><code>unzip file1.zip</code> — Extract a ZIP archive.</li>
+</ul>
+<hr>
+</section>
+<section id="rpm-packages" class="level2">
+<h2 class="anchored" data-anchor-id="rpm-packages">📦 RPM Packages</h2>
+<p><strong>Fedora, RHEL, CentOS and other RPM-based systems</strong></p>
+<ul>
+<li><code>rpm -ivh package.rpm</code> — Install an RPM package.</li>
+<li><code>rpm -U package.rpm</code> — Upgrade or install an RPM package.</li>
+<li><code>rpm -F package.rpm</code> — Upgrade only if the package is already installed.</li>
+<li><code>rpm -e package_name</code> — Remove an RPM package.</li>
+<li><code>rpm -qa</code> — List all installed RPM packages.</li>
+<li><code>rpm -qa | grep httpd</code> — Search installed packages for <code>httpd</code>.</li>
+<li><code>rpm -qi package_name</code> — Display package information.</li>
+<li><code>rpm -ql package_name</code> — List files installed by a package.</li>
+<li><code>rpm -qc package_name</code> — List configuration files installed by a package.</li>
+<li><code>rpm -qf /etc/httpd/conf/httpd.conf</code> — Find which package owns a file.</li>
+<li><code>rpm -qp package.rpm -l</code> — List files contained in an RPM package.</li>
+<li><code>rpm --import /path/to/RPM-GPG-KEY</code> — Import an RPM signing key.</li>
+<li><code>rpm --checksig package.rpm</code> — Verify the package signature.</li>
+<li><code>rpm -V package_name</code> — Verify installed package files.</li>
+<li><code>rpm -Va</code> — Verify all installed packages.</li>
+<li><code>rpm -Vp package.rpm</code> — Verify an uninstalled RPM package.</li>
+<li><code>rpmbuild --rebuild package.src.rpm</code> — Rebuild an RPM from a source package.</li>
+</ul>
+<hr>
+</section>
+<section id="yum-package-manager" class="level2">
+<h2 class="anchored" data-anchor-id="yum-package-manager">📦 YUM Package Manager</h2>
+<p><strong>Fedora, RHEL, CentOS and other RPM-based systems</strong></p>
+<ul>
+<li><code>yum install package_name</code> — Install a package.</li>
+<li><code>yum update</code> — Update installed packages.</li>
+<li><code>yum update package_name</code> — Update a specific package.</li>
+<li><code>yum remove package_name</code> — Remove a package.</li>
+<li><code>yum list</code> — List available and installed packages.</li>
+<li><code>yum search package_name</code> — Search for packages.</li>
+<li><code>yum clean packages</code> — Remove cached packages.</li>
+<li><code>yum clean headers</code> — Remove cached headers.</li>
+<li><code>yum clean all</code> — Remove all cached data.</li>
+</ul>
+<blockquote class="blockquote">
+<p><strong>Note:</strong> Modern Fedora/RHEL systems generally use <code>dnf</code> instead of <code>yum</code>.</p>
+</blockquote>
+<hr>
+</section>
+<section id="debian-ubuntu-packages" class="level2">
+<h2 class="anchored" data-anchor-id="debian-ubuntu-packages">📦 Debian / Ubuntu Packages</h2>
+<section id="dpkg" class="level3">
+<h3 class="anchored" data-anchor-id="dpkg">DPKG</h3>
+<ul>
+<li><code>dpkg -i package.deb</code> — Install a <code>.deb</code> package.</li>
+<li><code>dpkg -r package_name</code> — Remove a package.</li>
+<li><code>dpkg -l</code> — List installed packages.</li>
+<li><code>dpkg -l | grep package_name</code> — Search installed packages.</li>
+<li><code>dpkg -s package_name</code> — Display package information.</li>
+<li><code>dpkg -L package_name</code> — List files installed by a package.</li>
+<li><code>dpkg --contents package.deb</code> — List files contained in a <code>.deb</code>.</li>
+<li><code>dpkg -S /bin/ping</code> — Find which package owns a file.</li>
+</ul>
+</section>
+<section id="apt" class="level3">
+<h3 class="anchored" data-anchor-id="apt">APT</h3>
+<ul>
+<li><code>apt-get update</code> — Update package lists.</li>
+<li><code>apt-get upgrade</code> — Upgrade installed packages.</li>
+<li><code>apt-get install package_name</code> — Install a package.</li>
+<li><code>apt-get remove package_name</code> — Remove a package.</li>
+<li><code>apt-get purge package_name</code> — Remove a package and its configuration files.</li>
+<li><code>apt-get check</code> — Check for broken dependencies.</li>
+<li><code>apt-get clean</code> — Remove cached package files.</li>
+<li><code>apt-get autoclean</code> — Remove obsolete cached packages.</li>
+</ul>
+<hr>
+</section>
+</section>
+<section id="pacman" class="level2">
+<h2 class="anchored" data-anchor-id="pacman">🐧 Pacman</h2>
+<p><strong>Arch Linux and other pacman-based distributions</strong></p>
+<ul>
+<li><code>pacman -S package_name</code> — Install a package and its dependencies.</li>
+<li><code>pacman -R package_name</code> — Remove a package.</li>
+<li><code>pacman -Syu</code> — Synchronize package databases and upgrade the system.</li>
+</ul>
+<hr>
+</section>
+<section id="reading-files" class="level2">
+<h2 class="anchored" data-anchor-id="reading-files">📄 Reading Files</h2>
+<ul>
+<li><code>cat file1</code> — Display the contents of a file.</li>
+<li><code>tac file1</code> — Display a file in reverse line order.</li>
+<li><code>more file1</code> — View a file one screen at a time.</li>
+<li><code>less file1</code> — View and navigate through a file.</li>
+<li><code>head -n 2 file1</code> — Display the first two lines.</li>
+<li><code>tail -n 2 file1</code> — Display the last two lines.</li>
+<li><code>tail -f /var/log/messages</code> — Follow a log file as it is updated.</li>
+<li><code>cat -n file1</code> — Display a file with line numbers.</li>
+</ul>
+<hr>
+</section>
+<section id="search-and-text-processing" class="level2">
+<h2 class="anchored" data-anchor-id="search-and-text-processing">🔍 Search and Text Processing</h2>
+<ul>
+<li><code>grep "Aug" /var/log/messages</code> — Search for <code>Aug</code> in a file.</li>
+<li><code>grep "^Aug" /var/log/messages</code> — Search for lines beginning with <code>Aug</code>.</li>
+<li><code>grep "[0-9]" /var/log/messages</code> — Search for lines containing numbers.</li>
+<li><code>grep -R "Aug" /var/log/</code> — Recursively search <code>/var/log/</code>.</li>
+<li><code>sed 's/string1/string2/g' example.txt</code> — Replace <code>string1</code> with <code>string2</code>.</li>
+<li><code>sed '/^$/d' example.txt</code> — Remove empty lines.</li>
+<li><code>sed '/^[[:space:]]*#/d; /^$/d' example.txt</code> — Remove comments and empty lines.</li>
+<li><code>echo 'example' | tr '[:lower:]' '[:upper:]'</code> — Convert lowercase text to uppercase.</li>
+<li><code>sed -i '1d' example.txt</code> — Delete the first line.</li>
+<li><code>sed -n '/string1/p' example.txt</code> — Print lines containing <code>string1</code>.</li>
+<li><code>sed 's/[[:space:]]*$//' example.txt</code> — Remove trailing whitespace.</li>
+<li><code>sed 's/string1//g' example.txt</code> — Remove all occurrences of <code>string1</code>.</li>
+<li><code>sort file1 file2</code> — Sort the contents of two files.</li>
+<li><code>sort file1 file2 | uniq</code> — Sort and remove duplicate lines.</li>
+<li><code>sort file1 file2 | uniq -u</code> — Display lines that occur only once.</li>
+<li><code>sort file1 file2 | uniq -d</code> — Display duplicate lines.</li>
+<li><code>paste file1 file2</code> — Merge files line by line.</li>
+<li><code>paste -d '+' file1 file2</code> — Merge files using <code>+</code> as the delimiter.</li>
+<li><code>comm -1 file1 file2</code> — Show lines unique to <code>file2</code>.</li>
+<li><code>comm -2 file1 file2</code> — Show lines unique to <code>file1</code>.</li>
+<li><code>comm -3 file1 file2</code> — Show lines unique to either file.</li>
+<li><code>awk '{print $1}' file1</code> — Print the first field of each line.</li>
+<li><code>awk '{print $1,$3}' file1</code> — Print the first and third fields.</li>
+</ul>
+<hr>
+</section>
+<section id="file-format-conversion" class="level2">
+<h2 class="anchored" data-anchor-id="file-format-conversion">🔄 File Format Conversion</h2>
+<ul>
+<li><code>dos2unix file.txt</code> — Convert Windows/DOS line endings to Unix.</li>
+<li><code>unix2dos file.txt</code> — Convert Unix line endings to Windows/DOS.</li>
+<li><code>recode ..HTML &lt; page.txt &gt; page.html</code> — Convert text to HTML.</li>
+<li><code>recode -l</code> — List supported character sets.</li>
+</ul>
+<hr>
+</section>
+<section id="filesystem-checks" class="level2">
+<h2 class="anchored" data-anchor-id="filesystem-checks">💽 Filesystem Checks</h2>
+<blockquote class="blockquote">
+<p><strong>Warning:</strong> Filesystem repair commands should normally be run on an unmounted filesystem.</p>
+</blockquote>
+<ul>
+<li><code>badblocks -v /dev/sda1</code> — Check a partition for bad blocks.</li>
+<li><code>fsck /dev/sda1</code> — Check and repair a filesystem.</li>
+<li><code>e2fsck /dev/sda1</code> — Check and repair an ext2/ext3/ext4 filesystem.</li>
+<li><code>fsck.ext4 /dev/sda1</code> — Check an ext4 filesystem.</li>
+<li><code>fsck.vfat /dev/sda1</code> — Check a FAT filesystem.</li>
+</ul>
+<hr>
+</section>
+<section id="create-filesystems" class="level2">
+<h2 class="anchored" data-anchor-id="create-filesystems">💿 Create Filesystems</h2>
+<blockquote class="blockquote">
+<p><strong>Warning:</strong> Formatting a device destroys existing data.</p>
+</blockquote>
+<ul>
+<li><code>mkfs /dev/sda1</code> — Create a filesystem using the default filesystem type.</li>
+<li><code>mkfs.ext4 /dev/sda1</code> — Create an ext4 filesystem.</li>
+<li><code>mkfs.vfat /dev/sda1</code> — Create a FAT filesystem.</li>
+<li><code>mkswap /dev/sda3</code> — Create a swap area.</li>
+</ul>
+<hr>
+</section>
+<section id="swap" class="level2">
+<h2 class="anchored" data-anchor-id="swap">🔄 Swap</h2>
+<ul>
+<li><code>mkswap /dev/sda3</code> — Create a swap area.</li>
+<li><code>swapon /dev/sda3</code> — Enable a swap device.</li>
+<li><code>swapon --show</code> — Display active swap.</li>
+<li><code>swapoff /dev/sda3</code> — Disable a swap device.</li>
+</ul>
+<hr>
+</section>
+<section id="backup-and-synchronization" class="level2">
+<h2 class="anchored" data-anchor-id="backup-and-synchronization">💾 Backup and Synchronization</h2>
+<ul>
+<li><code>rsync -av --delete /home/ /tmp/home/</code> — Synchronize directories.</li>
+<li><code>rsync -av -e ssh --delete /home/ user@server:/tmp/home/</code> — Synchronize over SSH.</li>
+<li><code>rsync -az -e ssh /home/local/ user@server:/home/backup/</code> — Synchronize a directory over SSH with compression.</li>
+<li><code>tar -cpf backup.tar /home/user</code> — Create a tar backup.</li>
+<li><code>tar -xpf backup.tar</code> — Extract a tar backup.</li>
+<li><code>find /home/user1 -name '*.txt' -exec cp --parents {} /home/backup/ \;</code> — Copy matching files while preserving their directory structure.</li>
+<li><code>find /var/log -name '*.log' -print0 | tar --null -czf logs.tar.gz --files-from=-</code> — Archive log files into a compressed archive.</li>
+</ul>
+<hr>
+</section>
+<section id="cd-dvd-iso" class="level2">
+<h2 class="anchored" data-anchor-id="cd-dvd-iso">💿 CD / DVD / ISO</h2>
+<ul>
+<li><code>mount -o loop cd.iso /mnt/iso</code> — Mount an ISO image.</li>
+<li><code>mkisofs -o cd.iso data_cd</code> — Create an ISO image from a directory.</li>
+<li><code>cdrecord -v dev=/dev/cdrom cd.iso</code> — Burn an ISO image to a disc.</li>
+<li><code>gzip -dc cd_iso.gz | cdrecord dev=/dev/cdrom</code> — Burn a compressed ISO image.</li>
+<li><code>cd-paranoia -B</code> — Extract audio tracks from a CD.</li>
+<li><code>cdrecord --scanbus</code> — Scan for available CD/DVD devices.</li>
+</ul>
+<blockquote class="blockquote">
+<p><strong>Note:</strong> <code>cdrecord</code>, <code>mkisofs</code>, and similar optical-disc tools are legacy tools and may not be installed on modern distributions.</p>
+</blockquote>
+<hr>
+</section>
+<section id="network-lan-wi-fi" class="level2">
+<h2 class="anchored" data-anchor-id="network-lan-wi-fi">🌐 Network — LAN &amp; Wi-Fi</h2>
+<ul>
+<li><code>ip addr</code> — Display network interfaces and IP addresses.</li>
+<li><code>ip link show</code> — Display network interfaces.</li>
+<li><code>ip link set eth0 up</code> — Enable a network interface.</li>
+<li><code>ip link set eth0 down</code> — Disable a network interface.</li>
+<li><code>dhclient eth0</code> — Request an IP address from a DHCP server.</li>
+<li><code>ip route</code> — Display the routing table.</li>
+<li><code>ip route show</code> — Display current routes.</li>
+<li><code>hostname</code> — Display the system hostname.</li>
+<li><code>host www.example.com</code> — Resolve a hostname to an IP address.</li>
+<li><code>ethtool eth0</code> — Display Ethernet interface information.</li>
+<li><code>mii-tool eth0</code> — Display Ethernet link status.</li>
+<li><code>netstat -tupn</code> — Display active TCP/UDP connections and processes.</li>
+<li><code>netstat -tupln</code> — Display listening TCP/UDP ports and processes.</li>
+<li><code>tcpdump tcp port 80</code> — Capture TCP traffic on port 80.</li>
+<li><code>iwconfig eth1</code> — Display wireless interface information.</li>
+<li><code>iwlist scan</code> — Scan for available wireless networks.</li>
+</ul>
+<blockquote class="blockquote">
+<p><strong>Modern alternative:</strong> Use <code>ss</code> instead of <code>netstat</code> on most modern Linux systems.</p>
+</blockquote>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb25"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="ex">ss</span> <span class="at">-tupn</span></span>
+<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a><span class="ex">ss</span> <span class="at">-tuln</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<hr>
+</section>
+<section id="windows-networks-samba" class="level2">
+<h2 class="anchored" data-anchor-id="windows-networks-samba">🪟 Windows Networks — Samba</h2>
+<ul>
+<li><code>nbtscan IP_ADDRESS</code> — Scan for NetBIOS information.</li>
+<li><code>nmblookup -A IP_ADDRESS</code> — Query NetBIOS names.</li>
+<li><code>smbclient -L //IP_ADDRESS</code> — List available SMB shares.</li>
+<li><code>smbget -Rr smb://IP_ADDRESS/share</code> — Download files from an SMB share.</li>
+<li><code>mount -t cifs //server/share /mnt/share -o username=user</code> — Mount an SMB/CIFS share.</li>
+</ul>
+<hr>
+</section>
+<section id="iptables-firewall" class="level2">
+<h2 class="anchored" data-anchor-id="iptables-firewall">🛡️ IPTABLES Firewall</h2>
+<blockquote class="blockquote">
+<p><strong>Note:</strong> <code>iptables</code> is still available on many systems, but modern Linux distributions commonly use <code>nftables</code> or a frontend such as UFW.</p>
+</blockquote>
+<ul>
+<li><code>iptables -nL</code> — List firewall rules.</li>
+<li><code>iptables -t nat -L</code> — List NAT rules.</li>
+<li><code>iptables -F</code> — Flush filter rules.</li>
+<li><code>iptables -t nat -F</code> — Flush NAT rules.</li>
+<li><code>iptables -X</code> — Delete custom chains.</li>
+<li><code>iptables -A INPUT -p tcp --dport 23 -j ACCEPT</code> — Allow incoming Telnet traffic.</li>
+<li><code>iptables -A OUTPUT -p tcp --dport 80 -j DROP</code> — Block outgoing HTTP traffic.</li>
+<li><code>iptables -A FORWARD -p tcp --dport 110 -j ACCEPT</code> — Allow forwarded POP3 traffic.</li>
+<li><code>iptables -A INPUT -j LOG --log-prefix "DROP INPUT"</code> — Log incoming packets.</li>
+<li><code>iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE</code> — Enable NAT masquerading.</li>
+<li><code>iptables -t nat -A PREROUTING -p tcp --dport 22 -j DNAT --to-destination 10.0.0.2:22</code> — Forward incoming SSH traffic to another host.</li>
+</ul>
+<hr>
+</section>
+<section id="processes-and-system-monitoring" class="level2">
+<h2 class="anchored" data-anchor-id="processes-and-system-monitoring">⚙️ Processes and System Monitoring</h2>
+<ul>
+<li><code>top</code> — Display running processes and system resource usage.</li>
+<li><code>ps -eaf</code> — Display detailed information about running processes.</li>
+<li><code>ps -e -o pid,args --forest</code> — Display processes as a tree.</li>
+<li><code>pstree</code> — Display processes in a tree structure.</li>
+<li><code>kill -9 PID</code> — Forcefully terminate a process.</li>
+<li><code>kill -TERM PID</code> — Gracefully terminate a process.</li>
+<li><code>kill -HUP PID</code> — Send a HUP signal, commonly used to reload a service.</li>
+<li><code>lsof -p PID</code> — Display files opened by a process.</li>
+<li><code>lsof /home/user1</code> — Display processes using a directory.</li>
+<li><code>strace -c ls &gt;/dev/null</code> — Display system-call statistics for a command.</li>
+<li><code>strace -f -e open ls &gt;/dev/null</code> — Trace file-opening system calls.</li>
+<li><code>watch -n1 'cat /proc/interrupts'</code> — Repeatedly display interrupt information.</li>
+<li><code>last reboot</code> — Display system reboot history.</li>
+<li><code>last user1</code> — Display login history for <code>user1</code>.</li>
+<li><code>lsmod</code> — Display loaded kernel modules.</li>
+<li><code>free -m</code> — Display memory usage in MB.</li>
+<li><code>smartctl -A /dev/sda</code> — Display SMART health information.</li>
+<li><code>smartctl -i /dev/sda</code> — Display SMART device information.</li>
+<li><code>dmesg | tail</code> — Display the latest kernel messages.</li>
+<li><code>tail /var/log/messages</code> — Display the end of the system log, if available.</li>
+</ul>
+<hr>
+</section>
+<section id="help-and-documentation" class="level2">
+<h2 class="anchored" data-anchor-id="help-and-documentation">📚 Help and Documentation</h2>
+<ul>
+<li><code>apropos keyword</code> — Search manual pages by keyword.</li>
+<li><code>man ping</code> — Display the manual page for <code>ping</code>.</li>
+<li><code>whatis ping</code> — Display a short description of a command.</li>
+<li><code>command --help</code> — Display command-specific help.</li>
+<li><code>type command</code> — Show how the shell interprets a command.</li>
+<li><code>which command</code> — Display the executable path.</li>
+<li><code>ldd /usr/bin/ssh</code> — Display shared libraries required by an executable.</li>
+</ul>
+<hr>
+</section>
+<section id="encryption-and-downloads" class="level2">
+<h2 class="anchored" data-anchor-id="encryption-and-downloads">🔐 Encryption and Downloads</h2>
+<ul>
+<li><code>gpg -c file1</code> — Encrypt a file using a password.</li>
+<li><code>gpg file1.gpg</code> — Decrypt a GPG-encrypted file.</li>
+<li><code>wget -r https://example.com</code> — Recursively download a website.</li>
+<li><code>wget -c https://example.com/file.iso</code> — Continue a partially downloaded file.</li>
+<li><code>echo 'wget -c https://example.com/file.iso' | at 09:00</code> — Schedule a download for 09:00.</li>
+</ul>
+<hr>
+</section>
+<section id="scheduling" class="level2">
+<h2 class="anchored" data-anchor-id="scheduling">🕒 Scheduling</h2>
+<ul>
+<li><code>at 09:00</code> — Schedule a command to run once.</li>
+<li><code>atq</code> — List scheduled <code>at</code> jobs.</li>
+<li><code>atrm JOB_ID</code> — Remove a scheduled <code>at</code> job.</li>
+<li><code>crontab -e</code> — Edit the current user’s cron jobs.</li>
+<li><code>crontab -l</code> — List the current user’s cron jobs.</li>
+</ul>
+<hr>
+</section>
+<section id="shell-aliases" class="level2">
+<h2 class="anchored" data-anchor-id="shell-aliases">🔗 Shell Aliases</h2>
+<p>Create shortcuts for frequently used commands:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb26"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="bu">alias</span> ll=<span class="st">'ls -lah'</span></span>
+<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a><span class="bu">alias</span> la=<span class="st">'ls -A'</span></span>
+<span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a><span class="bu">alias</span> hh=<span class="st">'history'</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>To remove an alias:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb27"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="bu">unalias</span> ll</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>To make aliases persistent, add them to:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb28"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="ex">~/.bashrc</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Then reload the configuration:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb29"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="bu">source</span> ~/.bashrc</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./jekyll.html" class="pagination-link" aria-label="💎 Jekyll">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">💎 Jekyll</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

@@ -22,21 +22,371 @@
   {
     "objectID": "R.html",
     "href": "R.html",
-    "title": "R",
+    "title": "📊 R",
     "section": "",
     "text": "📘 Quatro\nPreview the book (auto-rebuild on save)\nquarto preview\nRender the entire book\nquarto render\nRender a specific file\nquarto render index.qmd\nRender to HTML\nquarto render --to html\nCheck Quarto version\nquarto check\nShow Quarto version\nquarto --version\nList available Quarto commands\nquarto help\n\n\n📦 renv\n\ninit project\n\nrenv::init()\n\nsave packages\n\nrenv::snapshot()\n\nrestore from lockfile\n\nrenv::restore()\n\ncheck differences\n\nrenv::status()\n\ninstall package\n\nrenv::install(\"pkg\")\n\nupdate packages\n\nrenv::update() \n\nremove unused\n\nrenv::clean()\n💡 Commit renv.lock for reproducibility",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>R</span>"
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>📊 R</span>"
     ]
   },
   {
     "objectID": "jekyll.html",
     "href": "jekyll.html",
-    "title": "Jekyll",
+    "title": "💎 Jekyll",
     "section": "",
     "text": "💎 Jekyll\nStart development server\njekyll serve\nClean generated files\njekyll clean\nBuild website\njekyll build",
     "crumbs": [
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Jekyll</span>"
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>💎 Jekyll</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html",
+    "href": "Terminal.html",
+    "title": "🖥️ Terminal",
+    "section": "",
+    "text": "&gt;_ ssh",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#installation",
+    "href": "Terminal.html#installation",
+    "title": "🖥️ Terminal",
+    "section": "Installation",
+    "text": "Installation\nUpdate the System\napt-get update\napt-get upgrade\nInstall the OpenSSH server:\nsudo apt-get install openssh-server\nCheck that the SSH service is running:\nsudo systemctl status ssh\nIf it is not running, start it:\nsudo systemctl start ssh\nEnable SSH to start automatically when the system boots:\nsudo systemctl enable ssh",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#configure-ssh",
+    "href": "Terminal.html#configure-ssh",
+    "title": "🖥️ Terminal",
+    "section": "Configure SSH",
+    "text": "Configure SSH\nEdit the SSH configuration file:\nsudo nano /etc/ssh/sshd_config\nFind:\nPort 22\nUncomment it and specify your desired port:\nPort 2222\nRecommended to change the following lines in /etc/sshd_config\nChallengeResponseAuthentication no\nPasswordAuthentication no\nUsePAM no\nPermitRootLogin no",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#useful-ssh-commands",
+    "href": "Terminal.html#useful-ssh-commands",
+    "title": "🖥️ Terminal",
+    "section": "Useful SSH Commands",
+    "text": "Useful SSH Commands\nsudo systemctl status ssh    # Check SSH server status\nsudo systemctl start ssh     # Start the SSH server\nsudo systemctl stop ssh      # Stop the SSH server\nsudo systemctl restart ssh   # Restart the SSH server\nsudo systemctl enable ssh    # Enable SSH at system startup\nsudo systemctl disable ssh   # Disable SSH at system startup",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#configure-ssh-key-authentication",
+    "href": "Terminal.html#configure-ssh-key-authentication",
+    "title": "🖥️ Terminal",
+    "section": "Configure SSH Key Authentication",
+    "text": "Configure SSH Key Authentication\nGenerate an SSH Key\nOn your local machine, generate an SSH key pair:\nssh-keygen -t rsa\nPress Enter to use the default file location, or specify a custom path.\nTransfer the Public Key to the Server ### Method 1 — scp\nCopy the public key to the server:\nscp ~/.ssh/id_rsa.pub user@server.com:~\nThen, on the server, add the key to authorized_keys:\ncat ~/id_rsa.pub &gt;&gt; ~/.ssh/authorized_keys\nSet the correct permissions:\nchmod 700 ~/.ssh\nchmod 600 ~/.ssh/authorized_keys\n\nMethod 2 — ssh-copy-id\nCopy the public key and add it to authorized_keys automatically:\nssh-copy-id -i ~/.ssh/id_rsa.pub user@server.com\nThis is usually the easier and recommended method.\nTest the Connection\nssh user@server.com\nIf key authentication is configured correctly, SSH should use your key instead of asking for the account password.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#system-information",
+    "href": "Terminal.html#system-information",
+    "title": "🖥️ Terminal",
+    "section": "🖥️ System Information",
+    "text": "🖥️ System Information\n\narch — Display the system architecture.\nuname -m — Display the machine hardware architecture.\nuname -r — Display the kernel release version.\ndmidecode -q — Display hardware information from SMBIOS/DMI.\nhdparm -i /dev/sda — Display drive identification information.\nhdparm -tT /dev/sda — Test disk read performance.\ncat /proc/cpuinfo — Display CPU information.\ncat /proc/interrupts — Display interrupt information.\ncat /proc/meminfo — Display detailed memory information.\ncat /proc/swaps — Display active swap devices.\ncat /proc/version — Display kernel version information.\ncat /proc/net/dev — Display network interface statistics.\ncat /proc/mounts — Display currently mounted filesystems.\nlspci -tv — Display PCI devices as a tree.\nlsusb -tv — Display USB devices as a tree.\ndate — Display the current date and time.\ncal 2007 — Display the calendar for 2007.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#shutdown-and-reboot",
+    "href": "Terminal.html#shutdown-and-reboot",
+    "title": "🖥️ Terminal",
+    "section": "🔌 Shutdown and Reboot",
+    "text": "🔌 Shutdown and Reboot\n\nshutdown -h now — Shut down the system immediately.\nshutdown -h +10 — Shut down the system in 10 minutes.\nshutdown -c — Cancel a scheduled shutdown.\nshutdown -r now — Reboot the system immediately.\nreboot — Reboot the system.\nlogout — Log out of the current shell session.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#files-and-directories",
+    "href": "Terminal.html#files-and-directories",
+    "title": "🖥️ Terminal",
+    "section": "📁 Files and Directories",
+    "text": "📁 Files and Directories\n\ncd /home — Change to the /home directory.\ncd .. — Move to the parent directory.\ncd ../.. — Move up two directory levels.\ncd — Return to the current user’s home directory.\ncd ~user — Go to another user’s home directory.\ncd - — Return to the previous directory.\npwd — Display the current working directory.\nls — List files and directories.\nls -F — List files with type indicators.\nls -l — List files in long format.\nls -a — List all files, including hidden files.\nls -lh — List files with human-readable sizes.\nls *[0-9]* — List files containing numbers in their names.\ntree — Display directories as a tree.\nmkdir dir1 — Create a directory named dir1.\nmkdir dir1 dir2 — Create multiple directories.\nmkdir -p /tmp/dir1/dir2 — Create nested directories.\nrm -f file1 — Force-remove a file.\nrmdir dir1 — Remove an empty directory.\nrm -rf dir1 — Recursively remove a directory and its contents.\nrm -rf dir1 dir2 — Remove multiple directories and their contents.\nmv dir1 new_dir — Rename or move a directory.\ncp file1 file2 — Copy file1 to file2.\ncp dir/* . — Copy the contents of dir to the current directory.\ncp -a /tmp/dir1 . — Copy a directory while preserving attributes.\ncp -a dir1 dir2 — Copy dir1 recursively to dir2.\nln -s file1 link1 — Create a symbolic link.\nln file1 link1 — Create a hard link.\ntouch file1 — Create an empty file or update its timestamp.\ntouch -t 0712250000 file1 — Set a specific timestamp using MMDDhhmm.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#find-files",
+    "href": "Terminal.html#find-files",
+    "title": "🖥️ Terminal",
+    "section": "🔎 Find Files",
+    "text": "🔎 Find Files\n\nfind / -name file1 — Search the entire filesystem for file1.\nfind / -user user1 — Find files owned by user1.\nfind /home/user1 -name \"*.bin\" — Find .bin files under /home/user1.\nfind /usr/bin -type f -atime +100 — Find files not accessed for more than 100 days.\nfind /usr/bin -type f -mtime -10 — Find files modified within the last 10 days.\nfind / -name \"*.rpm\" — Find RPM packages across the filesystem.\nfind / -xdev -name \"*.rpm\" — Search without crossing filesystem boundaries.\nlocate \"*.ps\" — Quickly search the database for .ps files.\nwhereis halt — Find the binary, source, and manual page for halt.\nwhich halt — Show the executable path used for halt.\n\n\nTip: locate uses a database that may need to be updated with updatedb.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#mount-and-unmount-filesystems",
+    "href": "Terminal.html#mount-and-unmount-filesystems",
+    "title": "🖥️ Terminal",
+    "section": "💾 Mount and Unmount Filesystems",
+    "text": "💾 Mount and Unmount Filesystems\n\nmount /dev/sda2 /mnt/sda2 — Mount a filesystem at /mnt/sda2.\numount /dev/sda2 — Unmount the filesystem.\nfuser -km /mnt/sda2 — Terminate processes using the mounted filesystem.\numount -n /mnt/sda2 — Unmount without updating /etc/mtab.\nmount /dev/fd0 /mnt/floppy — Mount a floppy disk.\nmount /dev/cdrom /mnt/cdrom — Mount a CD/DVD.\nmount -o loop file.iso /mnt/cdrom — Mount an ISO image.\nmount -t vfat /dev/sda5 /mnt/sda5 — Mount a FAT32 filesystem.\nmount -t cifs //server/share /mnt/share -o username=user — Mount a Windows SMB/CIFS share.\nmount --bind /home/user/prg /var/ftp/user — Bind one directory to another location.\n\n\nNote: Device names such as /dev/hda and /dev/hdc are legacy names. Modern systems normally use /dev/sda, /dev/nvme0n1, etc.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#disk-usage",
+    "href": "Terminal.html#disk-usage",
+    "title": "🖥️ Terminal",
+    "section": "💽 Disk Usage",
+    "text": "💽 Disk Usage\n\ndf -h — Display filesystem disk usage in human-readable format.\nls -lSr | more — List files by size, smallest first.\ndu -sh dir1 — Display the total size of dir1.\ndu -sk * | sort -rn — Display directories/files sorted by size.\ndu -sh * | sort -h — Display items sorted by human-readable size.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#users-and-groups",
+    "href": "Terminal.html#users-and-groups",
+    "title": "🖥️ Terminal",
+    "section": "👤 Users and Groups",
+    "text": "👤 Users and Groups\n\ngroupadd group_name — Create a new group.\ngroupdel group_name — Delete a group.\ngroupmod -n new_group_name old_group_name — Rename a group.\nuseradd user1 — Create a new user.\nuseradd -m -s /bin/bash user1 — Create a user with a home directory and Bash shell.\nuserdel -r user1 — Delete a user and their home directory.\nusermod -c \"User FTP\" user1 — Change a user’s description.\npasswd — Change the current user’s password.\npasswd user1 — Change another user’s password.\nchage -E 2026-12-31 user1 — Set an account expiration date.\npwck — Check the integrity of /etc/passwd and /etc/shadow.\ngrpck — Check the integrity of /etc/group.\nnewgrp group_name — Start a shell with a different group ID.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#file-permissions-and-ownership",
+    "href": "Terminal.html#file-permissions-and-ownership",
+    "title": "🖥️ Terminal",
+    "section": "🔐 File Permissions and Ownership",
+    "text": "🔐 File Permissions and Ownership\n\nls -lh — Display files with permissions and human-readable sizes.\nchmod ugo+rwx directory1 — Give user, group, and others read/write/execute permissions.\nchmod 777 directory1 — Give everyone full permissions.\n\n\nWarning: chmod 777 is usually not recommended because it grants excessive permissions.\n\n\nchmod go-rwx directory1 — Remove all permissions for group and others.\nchown user1 file1 — Change the owner of file1.\nchown -R user1 directory1 — Recursively change directory ownership.\nchgrp group1 file1 — Change the group ownership of a file.\nchown user1:group1 file1 — Change both owner and group.\nfind / -perm -4000 -type f — Find files with the SUID bit set.\nchmod u+s /bin/binary_file — Set the SUID bit.\nchmod u-s /bin/binary_file — Remove the SUID bit.\nchmod g+s /home/public — Set the SGID bit.\nchmod g-s /home/public — Remove the SGID bit.\nchmod +t /home/public — Set the sticky bit.\nchmod -t /home/public — Remove the sticky bit.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#extended-file-attributes",
+    "href": "Terminal.html#extended-file-attributes",
+    "title": "🖥️ Terminal",
+    "section": "🛡️ Extended File Attributes",
+    "text": "🛡️ Extended File Attributes\n\nchattr +a file1 — Allow a file to be modified only by appending.\nchattr +c file1 — Enable compression on supported filesystems.\nchattr +d file1 — Exclude the file from dump backups.\nchattr +i file1 — Make the file immutable.\nchattr +s file1 — Securely delete file contents when removed, if supported.\nchattr +S file1 — Make filesystem updates synchronous.\nchattr +u file1 — Preserve file contents for undelete support, if supported.\nlsattr — Display extended file attributes.\n\n\nImportant: chattr options depend on the filesystem and may not be supported everywhere.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#compression-and-archives",
+    "href": "Terminal.html#compression-and-archives",
+    "title": "🖥️ Terminal",
+    "section": "📦 Compression and Archives",
+    "text": "📦 Compression and Archives\n\nbunzip2 file1.bz2 — Decompress a .bz2 file.\ngunzip file1.gz — Decompress a .gz file.\ngzip file1 — Compress file1.\nbzip2 file1 — Compress file1 using bzip2.\ngzip -9 file1 — Compress using maximum gzip compression.\ntar -cvf archive.tar file1 — Create a tar archive.\ntar -cvf archive.tar file1 file2 dir1 — Create an archive from multiple files/directories.\ntar -tf archive.tar — List archive contents.\ntar -xvf archive.tar — Extract a tar archive.\ntar -xvf archive.tar -C /tmp — Extract an archive into /tmp.\ntar -cjf archive.tar.bz2 dir1 — Create a bzip2-compressed tar archive.\ntar -xjf archive.tar.bz2 — Extract a bzip2-compressed tar archive.\ntar -czf archive.tar.gz dir1 — Create a gzip-compressed tar archive.\ntar -xzf archive.tar.gz — Extract a gzip-compressed tar archive.\nzip file1.zip file1 — Create a ZIP archive.\nzip -r file1.zip file1 file2 dir1 — Create a ZIP archive recursively.\nunzip file1.zip — Extract a ZIP archive.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#rpm-packages",
+    "href": "Terminal.html#rpm-packages",
+    "title": "🖥️ Terminal",
+    "section": "📦 RPM Packages",
+    "text": "📦 RPM Packages\nFedora, RHEL, CentOS and other RPM-based systems\n\nrpm -ivh package.rpm — Install an RPM package.\nrpm -U package.rpm — Upgrade or install an RPM package.\nrpm -F package.rpm — Upgrade only if the package is already installed.\nrpm -e package_name — Remove an RPM package.\nrpm -qa — List all installed RPM packages.\nrpm -qa | grep httpd — Search installed packages for httpd.\nrpm -qi package_name — Display package information.\nrpm -ql package_name — List files installed by a package.\nrpm -qc package_name — List configuration files installed by a package.\nrpm -qf /etc/httpd/conf/httpd.conf — Find which package owns a file.\nrpm -qp package.rpm -l — List files contained in an RPM package.\nrpm --import /path/to/RPM-GPG-KEY — Import an RPM signing key.\nrpm --checksig package.rpm — Verify the package signature.\nrpm -V package_name — Verify installed package files.\nrpm -Va — Verify all installed packages.\nrpm -Vp package.rpm — Verify an uninstalled RPM package.\nrpmbuild --rebuild package.src.rpm — Rebuild an RPM from a source package.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#yum-package-manager",
+    "href": "Terminal.html#yum-package-manager",
+    "title": "🖥️ Terminal",
+    "section": "📦 YUM Package Manager",
+    "text": "📦 YUM Package Manager\nFedora, RHEL, CentOS and other RPM-based systems\n\nyum install package_name — Install a package.\nyum update — Update installed packages.\nyum update package_name — Update a specific package.\nyum remove package_name — Remove a package.\nyum list — List available and installed packages.\nyum search package_name — Search for packages.\nyum clean packages — Remove cached packages.\nyum clean headers — Remove cached headers.\nyum clean all — Remove all cached data.\n\n\nNote: Modern Fedora/RHEL systems generally use dnf instead of yum.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#debian-ubuntu-packages",
+    "href": "Terminal.html#debian-ubuntu-packages",
+    "title": "🖥️ Terminal",
+    "section": "📦 Debian / Ubuntu Packages",
+    "text": "📦 Debian / Ubuntu Packages\n\nDPKG\n\ndpkg -i package.deb — Install a .deb package.\ndpkg -r package_name — Remove a package.\ndpkg -l — List installed packages.\ndpkg -l | grep package_name — Search installed packages.\ndpkg -s package_name — Display package information.\ndpkg -L package_name — List files installed by a package.\ndpkg --contents package.deb — List files contained in a .deb.\ndpkg -S /bin/ping — Find which package owns a file.\n\n\n\nAPT\n\napt-get update — Update package lists.\napt-get upgrade — Upgrade installed packages.\napt-get install package_name — Install a package.\napt-get remove package_name — Remove a package.\napt-get purge package_name — Remove a package and its configuration files.\napt-get check — Check for broken dependencies.\napt-get clean — Remove cached package files.\napt-get autoclean — Remove obsolete cached packages.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#pacman",
+    "href": "Terminal.html#pacman",
+    "title": "🖥️ Terminal",
+    "section": "🐧 Pacman",
+    "text": "🐧 Pacman\nArch Linux and other pacman-based distributions\n\npacman -S package_name — Install a package and its dependencies.\npacman -R package_name — Remove a package.\npacman -Syu — Synchronize package databases and upgrade the system.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#reading-files",
+    "href": "Terminal.html#reading-files",
+    "title": "🖥️ Terminal",
+    "section": "📄 Reading Files",
+    "text": "📄 Reading Files\n\ncat file1 — Display the contents of a file.\ntac file1 — Display a file in reverse line order.\nmore file1 — View a file one screen at a time.\nless file1 — View and navigate through a file.\nhead -n 2 file1 — Display the first two lines.\ntail -n 2 file1 — Display the last two lines.\ntail -f /var/log/messages — Follow a log file as it is updated.\ncat -n file1 — Display a file with line numbers.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#search-and-text-processing",
+    "href": "Terminal.html#search-and-text-processing",
+    "title": "🖥️ Terminal",
+    "section": "🔍 Search and Text Processing",
+    "text": "🔍 Search and Text Processing\n\ngrep \"Aug\" /var/log/messages — Search for Aug in a file.\ngrep \"^Aug\" /var/log/messages — Search for lines beginning with Aug.\ngrep \"[0-9]\" /var/log/messages — Search for lines containing numbers.\ngrep -R \"Aug\" /var/log/ — Recursively search /var/log/.\nsed 's/string1/string2/g' example.txt — Replace string1 with string2.\nsed '/^$/d' example.txt — Remove empty lines.\nsed '/^[[:space:]]*#/d; /^$/d' example.txt — Remove comments and empty lines.\necho 'example' | tr '[:lower:]' '[:upper:]' — Convert lowercase text to uppercase.\nsed -i '1d' example.txt — Delete the first line.\nsed -n '/string1/p' example.txt — Print lines containing string1.\nsed 's/[[:space:]]*$//' example.txt — Remove trailing whitespace.\nsed 's/string1//g' example.txt — Remove all occurrences of string1.\nsort file1 file2 — Sort the contents of two files.\nsort file1 file2 | uniq — Sort and remove duplicate lines.\nsort file1 file2 | uniq -u — Display lines that occur only once.\nsort file1 file2 | uniq -d — Display duplicate lines.\npaste file1 file2 — Merge files line by line.\npaste -d '+' file1 file2 — Merge files using + as the delimiter.\ncomm -1 file1 file2 — Show lines unique to file2.\ncomm -2 file1 file2 — Show lines unique to file1.\ncomm -3 file1 file2 — Show lines unique to either file.\nawk '{print $1}' file1 — Print the first field of each line.\nawk '{print $1,$3}' file1 — Print the first and third fields.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#file-format-conversion",
+    "href": "Terminal.html#file-format-conversion",
+    "title": "🖥️ Terminal",
+    "section": "🔄 File Format Conversion",
+    "text": "🔄 File Format Conversion\n\ndos2unix file.txt — Convert Windows/DOS line endings to Unix.\nunix2dos file.txt — Convert Unix line endings to Windows/DOS.\nrecode ..HTML &lt; page.txt &gt; page.html — Convert text to HTML.\nrecode -l — List supported character sets.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#filesystem-checks",
+    "href": "Terminal.html#filesystem-checks",
+    "title": "🖥️ Terminal",
+    "section": "💽 Filesystem Checks",
+    "text": "💽 Filesystem Checks\n\nWarning: Filesystem repair commands should normally be run on an unmounted filesystem.\n\n\nbadblocks -v /dev/sda1 — Check a partition for bad blocks.\nfsck /dev/sda1 — Check and repair a filesystem.\ne2fsck /dev/sda1 — Check and repair an ext2/ext3/ext4 filesystem.\nfsck.ext4 /dev/sda1 — Check an ext4 filesystem.\nfsck.vfat /dev/sda1 — Check a FAT filesystem.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#create-filesystems",
+    "href": "Terminal.html#create-filesystems",
+    "title": "🖥️ Terminal",
+    "section": "💿 Create Filesystems",
+    "text": "💿 Create Filesystems\n\nWarning: Formatting a device destroys existing data.\n\n\nmkfs /dev/sda1 — Create a filesystem using the default filesystem type.\nmkfs.ext4 /dev/sda1 — Create an ext4 filesystem.\nmkfs.vfat /dev/sda1 — Create a FAT filesystem.\nmkswap /dev/sda3 — Create a swap area.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#swap",
+    "href": "Terminal.html#swap",
+    "title": "🖥️ Terminal",
+    "section": "🔄 Swap",
+    "text": "🔄 Swap\n\nmkswap /dev/sda3 — Create a swap area.\nswapon /dev/sda3 — Enable a swap device.\nswapon --show — Display active swap.\nswapoff /dev/sda3 — Disable a swap device.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#backup-and-synchronization",
+    "href": "Terminal.html#backup-and-synchronization",
+    "title": "🖥️ Terminal",
+    "section": "💾 Backup and Synchronization",
+    "text": "💾 Backup and Synchronization\n\nrsync -av --delete /home/ /tmp/home/ — Synchronize directories.\nrsync -av -e ssh --delete /home/ user@server:/tmp/home/ — Synchronize over SSH.\nrsync -az -e ssh /home/local/ user@server:/home/backup/ — Synchronize a directory over SSH with compression.\ntar -cpf backup.tar /home/user — Create a tar backup.\ntar -xpf backup.tar — Extract a tar backup.\nfind /home/user1 -name '*.txt' -exec cp --parents {} /home/backup/ \\; — Copy matching files while preserving their directory structure.\nfind /var/log -name '*.log' -print0 | tar --null -czf logs.tar.gz --files-from=- — Archive log files into a compressed archive.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#cd-dvd-iso",
+    "href": "Terminal.html#cd-dvd-iso",
+    "title": "🖥️ Terminal",
+    "section": "💿 CD / DVD / ISO",
+    "text": "💿 CD / DVD / ISO\n\nmount -o loop cd.iso /mnt/iso — Mount an ISO image.\nmkisofs -o cd.iso data_cd — Create an ISO image from a directory.\ncdrecord -v dev=/dev/cdrom cd.iso — Burn an ISO image to a disc.\ngzip -dc cd_iso.gz | cdrecord dev=/dev/cdrom — Burn a compressed ISO image.\ncd-paranoia -B — Extract audio tracks from a CD.\ncdrecord --scanbus — Scan for available CD/DVD devices.\n\n\nNote: cdrecord, mkisofs, and similar optical-disc tools are legacy tools and may not be installed on modern distributions.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#network-lan-wi-fi",
+    "href": "Terminal.html#network-lan-wi-fi",
+    "title": "🖥️ Terminal",
+    "section": "🌐 Network — LAN & Wi-Fi",
+    "text": "🌐 Network — LAN & Wi-Fi\n\nip addr — Display network interfaces and IP addresses.\nip link show — Display network interfaces.\nip link set eth0 up — Enable a network interface.\nip link set eth0 down — Disable a network interface.\ndhclient eth0 — Request an IP address from a DHCP server.\nip route — Display the routing table.\nip route show — Display current routes.\nhostname — Display the system hostname.\nhost www.example.com — Resolve a hostname to an IP address.\nethtool eth0 — Display Ethernet interface information.\nmii-tool eth0 — Display Ethernet link status.\nnetstat -tupn — Display active TCP/UDP connections and processes.\nnetstat -tupln — Display listening TCP/UDP ports and processes.\ntcpdump tcp port 80 — Capture TCP traffic on port 80.\niwconfig eth1 — Display wireless interface information.\niwlist scan — Scan for available wireless networks.\n\n\nModern alternative: Use ss instead of netstat on most modern Linux systems.\n\nss -tupn\nss -tuln",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#windows-networks-samba",
+    "href": "Terminal.html#windows-networks-samba",
+    "title": "🖥️ Terminal",
+    "section": "🪟 Windows Networks — Samba",
+    "text": "🪟 Windows Networks — Samba\n\nnbtscan IP_ADDRESS — Scan for NetBIOS information.\nnmblookup -A IP_ADDRESS — Query NetBIOS names.\nsmbclient -L //IP_ADDRESS — List available SMB shares.\nsmbget -Rr smb://IP_ADDRESS/share — Download files from an SMB share.\nmount -t cifs //server/share /mnt/share -o username=user — Mount an SMB/CIFS share.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#iptables-firewall",
+    "href": "Terminal.html#iptables-firewall",
+    "title": "🖥️ Terminal",
+    "section": "🛡️ IPTABLES Firewall",
+    "text": "🛡️ IPTABLES Firewall\n\nNote: iptables is still available on many systems, but modern Linux distributions commonly use nftables or a frontend such as UFW.\n\n\niptables -nL — List firewall rules.\niptables -t nat -L — List NAT rules.\niptables -F — Flush filter rules.\niptables -t nat -F — Flush NAT rules.\niptables -X — Delete custom chains.\niptables -A INPUT -p tcp --dport 23 -j ACCEPT — Allow incoming Telnet traffic.\niptables -A OUTPUT -p tcp --dport 80 -j DROP — Block outgoing HTTP traffic.\niptables -A FORWARD -p tcp --dport 110 -j ACCEPT — Allow forwarded POP3 traffic.\niptables -A INPUT -j LOG --log-prefix \"DROP INPUT\" — Log incoming packets.\niptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE — Enable NAT masquerading.\niptables -t nat -A PREROUTING -p tcp --dport 22 -j DNAT --to-destination 10.0.0.2:22 — Forward incoming SSH traffic to another host.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#processes-and-system-monitoring",
+    "href": "Terminal.html#processes-and-system-monitoring",
+    "title": "🖥️ Terminal",
+    "section": "⚙️ Processes and System Monitoring",
+    "text": "⚙️ Processes and System Monitoring\n\ntop — Display running processes and system resource usage.\nps -eaf — Display detailed information about running processes.\nps -e -o pid,args --forest — Display processes as a tree.\npstree — Display processes in a tree structure.\nkill -9 PID — Forcefully terminate a process.\nkill -TERM PID — Gracefully terminate a process.\nkill -HUP PID — Send a HUP signal, commonly used to reload a service.\nlsof -p PID — Display files opened by a process.\nlsof /home/user1 — Display processes using a directory.\nstrace -c ls &gt;/dev/null — Display system-call statistics for a command.\nstrace -f -e open ls &gt;/dev/null — Trace file-opening system calls.\nwatch -n1 'cat /proc/interrupts' — Repeatedly display interrupt information.\nlast reboot — Display system reboot history.\nlast user1 — Display login history for user1.\nlsmod — Display loaded kernel modules.\nfree -m — Display memory usage in MB.\nsmartctl -A /dev/sda — Display SMART health information.\nsmartctl -i /dev/sda — Display SMART device information.\ndmesg | tail — Display the latest kernel messages.\ntail /var/log/messages — Display the end of the system log, if available.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#help-and-documentation",
+    "href": "Terminal.html#help-and-documentation",
+    "title": "🖥️ Terminal",
+    "section": "📚 Help and Documentation",
+    "text": "📚 Help and Documentation\n\napropos keyword — Search manual pages by keyword.\nman ping — Display the manual page for ping.\nwhatis ping — Display a short description of a command.\ncommand --help — Display command-specific help.\ntype command — Show how the shell interprets a command.\nwhich command — Display the executable path.\nldd /usr/bin/ssh — Display shared libraries required by an executable.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#encryption-and-downloads",
+    "href": "Terminal.html#encryption-and-downloads",
+    "title": "🖥️ Terminal",
+    "section": "🔐 Encryption and Downloads",
+    "text": "🔐 Encryption and Downloads\n\ngpg -c file1 — Encrypt a file using a password.\ngpg file1.gpg — Decrypt a GPG-encrypted file.\nwget -r https://example.com — Recursively download a website.\nwget -c https://example.com/file.iso — Continue a partially downloaded file.\necho 'wget -c https://example.com/file.iso' | at 09:00 — Schedule a download for 09:00.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#scheduling",
+    "href": "Terminal.html#scheduling",
+    "title": "🖥️ Terminal",
+    "section": "🕒 Scheduling",
+    "text": "🕒 Scheduling\n\nat 09:00 — Schedule a command to run once.\natq — List scheduled at jobs.\natrm JOB_ID — Remove a scheduled at job.\ncrontab -e — Edit the current user’s cron jobs.\ncrontab -l — List the current user’s cron jobs.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
+    ]
+  },
+  {
+    "objectID": "Terminal.html#shell-aliases",
+    "href": "Terminal.html#shell-aliases",
+    "title": "🖥️ Terminal",
+    "section": "🔗 Shell Aliases",
+    "text": "🔗 Shell Aliases\nCreate shortcuts for frequently used commands:\nalias ll='ls -lah'\nalias la='ls -A'\nalias hh='history'\nTo remove an alias:\nunalias ll\nTo make aliases persistent, add them to:\n~/.bashrc\nThen reload the configuration:\nsource ~/.bashrc",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>🖥️ Terminal</span>"
     ]
   }
 ]

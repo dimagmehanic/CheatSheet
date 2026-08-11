@@ -21,6 +21,7 @@ book:
     - index.qmd
     - R.qmd
     - jekyll.qmd
+    - Terminal.qmd
 format:
   html:
     theme: cosmo
